@@ -120,7 +120,7 @@ function table.pack(...) end
 ---@param tbl table The table containing the elements to retrieve.
 ---@param start? integer The index of the first element to retrieve.
 ---@param finish? integer The index of the last element to retrieve.
----@return ... The elements in the specified range.
+---@return any ... The elements in the specified range.
 function table.unpack(tbl, start, finish) end
 
 ---Sorts the elements of a table in place.
