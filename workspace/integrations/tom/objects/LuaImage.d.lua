@@ -1,43 +1,43 @@
 ---@meta
 
 ---@class tom.LuaImage
-local LuaImage = {
-	---Returns the width of the image in pixels.
-	---@return number width
-	getWidth = function() end,
+local LuaImage = {}
 
-	---Returns the height of the image in pixels.
-	---@return number height
-	getHeight = function() end,
+---Returns the width of the image in pixels.
+---@return number width
+function LuaImage.getWidth() end
 
-	---Samples the image at the specified coordinates (`x`, `y`) and returns the color of the pixel at that location.
-	---@param x number
-	---@param y number
-	---@return number rgb_color
-	getRGB = function(x, y) end,
+---Returns the height of the image in pixels.
+---@return number height
+function LuaImage.getHeight() end
 
-	---Sets the color of the pixel at the specified coordinates (`x`, `y`) to the specified RGB color.
-	---@param x number
-	---@param y number
-	---@param color number
-	setRGB = function(x, y, color) end,
+---Samples the image at the specified coordinates (`x`, `y`) and returns the color of the pixel at that location.
+---@param x number
+---@param y number
+---@return number rgb_color
+function LuaImage.getRGB(x, y) end
 
-	---Returns the image as a tuple of unpacked ARGB numbers.
-	---@return number ...
-	getAsBuffer = function() end,
+---Sets the color of the pixel at the specified coordinates (`x`, `y`) to the specified RGB color.
+---@param x number
+---@param y number
+---@param color number
+function LuaImage.setRGB(x, y, color) end
 
-	---Saves the image into a [LuaByteBuffer](lua://tom.LuaByteBuffer) and returns it.
-	---@return tom.LuaByteBuffer
-	saveImage = function() end,
+---Returns the image as a tuple of unpacked ARGB numbers.
+---@return number ...
+function LuaImage.getAsBuffer() end
 
-	---Returns a [2D GPU context](lua://tom.GPU2DContext) where the output is drawn onto this image.
-	---@return tom.GPU2DContext
-	gpuDraw = function() end,
+---Saves the image into a [LuaByteBuffer](lua://tom.LuaByteBuffer) and returns it.
+---@return tom.LuaByteBuffer
+function LuaImage.saveImage() end
 
-	---Removes the image from the used VRAM amount and marks the image as invalid.
-	free = function() end,
+---Returns a [2D GPU context](lua://tom.GPU2DContext) where the output is drawn onto this image.
+---@return tom.GPU2DContext
+function LuaImage.gpuDraw() end
 
-	---Returns a string reference to the image. The reference is only usuable on the same peripheral.
-	---@return string reference
-	ref = function() end,
-}
+---Removes the image from the used VRAM amount and marks the image as invalid.
+function LuaImage.free() end
+
+---Returns a string reference to the image. The reference is only usuable on the same peripheral.
+---@return string reference
+function LuaImage.ref() end

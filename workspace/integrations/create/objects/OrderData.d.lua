@@ -19,37 +19,37 @@
 ---your own package sorting system. The data provided is not mutable and never changes.
 ---
 ---@class create.OrderData
-local OrderData = {
-	---Gets the crafting recipes associated with the order.
-	---@return create.types.logistics.Craft[]
-	getCrafts = function() end,
+local OrderData = {}
 
-	---Gets the index of the package.
-	---@return integer
-	getIndex = function() end,
+---Gets the crafting recipes associated with the order.
+---@return create.types.logistics.Craft[]
+function OrderData.getCrafts() end
 
-	---Gets the Link Index of the package.
-	---@return integer
-	getLinkIndex = function() end,
+---Gets the index of the package.
+---@return integer
+function OrderData.getIndex() end
 
-	---Gets the Order ID of the package.
-	---@return integer
-	getOrderID = function() end,
+---Gets the Link Index of the package.
+---@return integer
+function OrderData.getLinkIndex() end
 
-	---Indicates if this is the final package from the same packager.
-	---@return boolean
-	isFinal = function() end,
+---Gets the Order ID of the package.
+---@return integer
+function OrderData.getOrderID() end
 
-	---Indicates if this package is part of the last link in the order.
-	---@return boolean
-	isFinalLink = function() end,
+---Indicates if this is the final package from the same packager.
+---@return boolean
+function OrderData.isFinal() end
 
-	---Gets detailed information for a specific item stack in the order.
-	---@param slot integer
-	---@return cc.types.items.ItemStackDetails?
-	getItemDetail = function(slot) end,
+---Indicates if this package is part of the last link in the order.
+---@return boolean
+function OrderData.isFinalLink() end
 
-	---Lists basic information about all items in the complete order, even if they are not in the package.
-	---@return cc.types.items.ItemStackDetails[]?
-	list = function() end,
-}
+---Gets detailed information for a specific item stack in the order.
+---@param slot integer
+---@return cc.types.items.ItemStackDetails?
+function OrderData.getItemDetail(slot) end
+
+---Lists basic information about all items in the complete order, even if they are not in the package.
+---@return cc.types.items.ItemStackDetails[]?
+function OrderData.list() end

@@ -1,12 +1,12 @@
 ---@meta
 
----@class ap.peripheral.turtle.Compass
-local Compass = {
-	getName = function() end,
+---@class ap.peripheral.Compass
+local Compass = {}
 
-	getConfiguration = function() end,
+function Compass.getName() end
 
-	---Returns the cardinal direction the turtle is currently facing (north, west, south, east).
-	---@return "north" | "south" | "east" | "west" facing
-	getFacing = function() end,
-}
+function Compass.getConfiguration() end
+
+---Returns the cardinal direction the turtle is currently facing (north, west, south, east).
+---@return "north" | "south" | "east" | "west" facing
+function Compass.getFacing() end

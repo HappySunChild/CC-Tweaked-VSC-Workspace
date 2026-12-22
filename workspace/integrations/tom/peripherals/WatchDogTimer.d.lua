@@ -2,23 +2,23 @@
 
 ---Watch Dog Timer restarts the computer if the internal timer reaches the limit.
 ---@class tom.peripheral.WatchDogTimer
-local WatchDogTimer = {
-	---Enables or disables the Watch Dog Timer.
-	---@param enabled boolean
-	setEnabled = function(enabled) end,
+local WatchDogTimer = {}
 
-	---Returns whether the timer is currently running.
-	---@return boolean enabled
-	isEnabled = function() end,
+---Enables or disables the Watch Dog Timer.
+---@param enabled boolean
+function WatchDogTimer.setEnabled(enabled) end
 
-	---Sets the time limit.
-	---@param timeout number
-	setTimeout = function(timeout) end,
+---Returns whether the timer is currently running.
+---@return boolean enabled
+function WatchDogTimer.isEnabled() end
 
-	---Returns the time limit set by [setTimeout](lua://tom.peripheral.WatchDogTimer.setTimeout)
-	---@return number timeout
-	getTimeout = function() end,
+---Sets the time limit.
+---@param timeout number
+function WatchDogTimer.setTimeout(timeout) end
 
-	---Restarts the timer.
-	reset = function() end,
-}
+---Returns the time limit set by [setTimeout](lua://tom.peripheral.WatchDogTimer.setTimeout)
+---@return number timeout
+function WatchDogTimer.getTimeout() end
+
+---Restarts the timer.
+function WatchDogTimer.reset() end

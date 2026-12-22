@@ -1,28 +1,28 @@
 ---@meta
 
 ---@class create.peripheral.TrainSignal
-local TrainSignal = {
-	---Returns the train signal's currently displayed signal, as how the trains see it.
-	---@return create.types.train.SignalState
-	getState = function() end,
+local TrainSignal = {}
 
-	---Returns if the signal is forced red by the computer.
-	---@return boolean forced
-	isForcedRed = function() end,
-	---Forces the signal to be red regardless of redstoen and free space ahead.
-	---
-	---Goes back to default behavior when losing connection with the computer.
-	---@param forced boolean
-	setForcedRed = function(forced) end,
+---Returns the train signal's currently displayed signal, as how the trains see it.
+---@return create.types.train.SignalState
+function TrainSignal.getState() end
 
-	---Gets the train signal's signal type (Normally toggled with a wrench) as how the trains see it.
-	---@return create.types.train.SignalType
-	getSignalType = function() end,
+---Returns if the signal is forced red by the computer.
+---@return boolean forced
+function TrainSignal.isForcedRed() end
+---Forces the signal to be red regardless of redstoen and free space ahead.
+---
+---Goes back to default behavior when losing connection with the computer.
+---@param forced boolean
+function TrainSignal.setForcedRed(forced) end
 
-	---Cycles through the train signal's signal types like if you used a wrench on it.
-	cycleSignalType = function() end,
+---Gets the train signal's signal type (Normally toggled with a wrench) as how the trains see it.
+---@return create.types.train.SignalType
+function TrainSignal.getSignalType() end
 
-	---Returns a list of train names that are blocking the track.
-	---@return string[] names
-	listBlockingTrainNames = function() end,
-}
+---Cycles through the train signal's signal types like if you used a wrench on it.
+function TrainSignal.cycleSignalType() end
+
+---Returns a list of train names that are blocking the track.
+---@return string[] names
+function TrainSignal.listBlockingTrainNames() end

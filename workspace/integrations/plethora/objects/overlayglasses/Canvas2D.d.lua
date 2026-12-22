@@ -11,75 +11,75 @@
 ---@class plethora.Canvas2D.Rectangle : plethora.overlayglasses.components.Removable, plethora.overlayglasses.components.Colorable, plethora.overlayglasses.components.Positional2D, plethora.overlayglasses.components.Resizable2D
 
 ---@class plethora.Canvas2D : plethora.Documented
-local Canvas2D = {
-	---Removes all objects.
-	clear = function() end,
+local Canvas2D = {}
 
-	---Returns the size of this canvas.
-	---@return number width
-	---@return number height
-	getSize = function() end,
+---Removes all objects.
+function Canvas2D.clear() end
 
-	---Creates a new object group.
-	---@param position plethora.types.Position2D
-	---@return plethora.Canvas2D.Group
-	addGroup = function(position) end,
+---Returns the size of this canvas.
+---@return number width
+---@return number height
+function Canvas2D.getSize() end
 
-	---Creates a new line loop, composed of many points.
-	---@vararg plethora.types.Position2D | number
-	---@return plethora.Canvas2D.Lines
-	addLines = function(...) end,
+---Creates a new object group.
+---@param position plethora.types.Position2D
+---@return plethora.Canvas2D.Group
+function Canvas2D.addGroup(position) end
 
-	---Creates a new line.
-	---@param start plethora.types.Position2D
-	---@param finish plethora.types.Position2D
-	---@param color? integer
-	---@param thickness? number
-	---@return plethora.Canvas2D.Line
-	addLine = function(start, finish, color, thickness) end,
+---Creates a new line loop, composed of many points.
+---@vararg plethora.types.Position2D | number
+---@return plethora.Canvas2D.Lines
+function Canvas2D.addLines(...) end
 
-	---Creates a new dot.
-	---@param position plethora.types.Position2D
-	---@param color? integer
-	---@param size? number
-	---@return plethora.Canvas2D.Dot
-	addDot = function(position, color, size) end,
+---Creates a new line.
+---@param start plethora.types.Position2D
+---@param finish plethora.types.Position2D
+---@param color? integer
+---@param thickness? number
+---@return plethora.Canvas2D.Line
+function Canvas2D.addLine(start, finish, color, thickness) end
 
-	---Creates a new rectangle.
-	---@param x number
-	---@param y number
-	---@param width number
-	---@param height number
-	---@param color? integer
-	---@return plethora.Canvas2D.Rectangle
-	addRectangle = function(x, y, width, height, color) end,
+---Creates a new dot.
+---@param position plethora.types.Position2D
+---@param color? integer
+---@param size? number
+---@return plethora.Canvas2D.Dot
+function Canvas2D.addDot(position, color, size) end
 
-	---Creates a new text object.
-	---@param position plethora.types.Position2D
-	---@param text string
-	---@param color? integer
-	---@param size? number
-	---@return plethora.Canvas2D.Text
-	addText = function(position, text, color, size) end,
+---Creates a new rectangle.
+---@param x number
+---@param y number
+---@param width number
+---@param height number
+---@param color? integer
+---@return plethora.Canvas2D.Rectangle
+function Canvas2D.addRectangle(x, y, width, height, color) end
 
-	---Creates a new triangle.
-	---@param p1 plethora.types.Position2D
-	---@param p2 plethora.types.Position2D
-	---@param p3 plethora.types.Position2D
-	---@param color? integer
-	---@return plethora.Canvas2D.Triangle
-	addTriangle = function(p1, p2, p3, color) end,
+---Creates a new text object.
+---@param position plethora.types.Position2D
+---@param text string
+---@param color? integer
+---@param size? number
+---@return plethora.Canvas2D.Text
+function Canvas2D.addText(position, text, color, size) end
 
-	---Creates a item icon.
-	---@param position plethora.types.Position2D
-	---@param item string
-	---@param damage? integer
-	---@param scale? number
-	---@return plethora.Canvas2D.Item
-	addItem = function(position, item, damage, scale) end,
+---Creates a new triangle.
+---@param p1 plethora.types.Position2D
+---@param p2 plethora.types.Position2D
+---@param p3 plethora.types.Position2D
+---@param color? integer
+---@return plethora.Canvas2D.Triangle
+function Canvas2D.addTriangle(p1, p2, p3, color) end
 
-	---Creates a new polygon, composed of many points.
-	---@vararg plethora.types.Position2D | number
-	---@return plethora.Canvas2D.Polygon
-	addPolygon = function(...) end,
-}
+---Creates a item icon.
+---@param position plethora.types.Position2D
+---@param item string
+---@param damage? integer
+---@param scale? number
+---@return plethora.Canvas2D.Item
+function Canvas2D.addItem(position, item, damage, scale) end
+
+---Creates a new polygon, composed of many points.
+---@vararg plethora.types.Position2D | number
+---@return plethora.Canvas2D.Polygon
+function Canvas2D.addPolygon(...) end

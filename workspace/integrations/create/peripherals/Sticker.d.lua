@@ -1,24 +1,24 @@
 ---@meta
 
 ---@class create.peripheral.Sticker
-local Sticker = {
-	---Returns whether the sticker is extended.
-	---@return boolean extended
-	isExtended = function() end,
+local Sticker = {}
 
-	---Returns whether the stick is sticking to a block.
-	---@return boolean attached
-	isAttachedToBlock = function() end,
+---Returns whether the sticker is extended.
+---@return boolean extended
+function Sticker.isExtended() end
 
-	---Extends the sticker.
-	---@return boolean success Whether the sticker actually extended.
-	extend = function() end,
+---Returns whether the stick is sticking to a block.
+---@return boolean attached
+function Sticker.isAttachedToBlock() end
 
-	---Retracts the sticker.
-	---@return boolean success Whether the sticker actually retracted.
-	retract = function() end,
+---Extends the sticker.
+---@return boolean success Whether the sticker actually extended.
+function Sticker.extend() end
 
-	---Toggles between the sticker being retracted and extended, regardless of it's previous state
-	---@return boolean success Whether the sticker was able to toggle it's state.
-	toggle = function() end,
-}
+---Retracts the sticker.
+---@return boolean success Whether the sticker actually retracted.
+function Sticker.retract() end
+
+---Toggles between the sticker being retracted and extended, regardless of it's previous state
+---@return boolean success Whether the sticker was able to toggle it's state.
+function Sticker.toggle() end

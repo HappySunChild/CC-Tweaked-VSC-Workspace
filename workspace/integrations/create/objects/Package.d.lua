@@ -15,29 +15,29 @@
 ---You can change it's address with `setAddress()` while it remains there.
 ---
 ---@class create.Package
-local Package = {
-	---Gets the package's address.
-	---@return string
-	getAddress = function() end,
+local Package = {}
 
-	---Sets the package's address to the given value if it `isEditable()`.
-	---@param address string
-	setAddress = function(address) end,
+---Gets the package's address.
+---@return string
+function Package.getAddress() end
 
-	---Gets the `OrderData` object of the package if it's an encoded package.
-	---@return create.OrderData
-	getOrderData = function() end,
+---Sets the package's address to the given value if it `isEditable()`.
+---@param address string
+function Package.setAddress(address) end
 
-	---Returns whether the package is sitting inside the packager/repackager you received this `Package` from.
-	---@return boolean
-	isEditable = function() end,
+---Gets the `OrderData` object of the package if it's an encoded package.
+---@return create.OrderData
+function Package.getOrderData() end
 
-	---Gets detailed information about an item in the package.
-	---@param slot integer
-	---@return cc.types.items.ItemStackDetails?
-	getItemDetail = function(slot) end,
+---Returns whether the package is sitting inside the packager/repackager you received this `Package` from.
+---@return boolean
+function Package.isEditable() end
 
-	---List all items inside the package. This returns a table, with an entry for each slot.
-	---@return cc.types.items.ItemStackDetails[]
-	list = function() end,
-}
+---Gets detailed information about an item in the package.
+---@param slot integer
+---@return cc.types.items.ItemStackDetails?
+function Package.getItemDetail(slot) end
+
+---List all items inside the package. This returns a table, with an entry for each slot.
+---@return cc.types.items.ItemStackDetails[]
+function Package.list() end

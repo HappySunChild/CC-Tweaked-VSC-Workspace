@@ -32,24 +32,24 @@
 ---@field blinkOffTime? integer Downtime between blinks in ticks
 
 ---@class create.peripheral.NixieTube
-local NixieTube = {
-	---Sets the text on the nixie tubes.
-	---@param text string
-	---@param color? create.peripheral.NixieTube.Color Name of the color (dye) to display the text.
-	setText = function(text, color) end,
+local NixieTube = {}
 
-	---Sets the nixie tube's color.
-	---@param color create.peripheral.NixieTube.Color Name of the color (dye) to display the text.
-	setTextColor = function(color) end,
+---Sets the text on the nixie tubes.
+---@param text string
+---@param color? create.peripheral.NixieTube.Color Name of the color (dye) to display the text.
+function NixieTube.setText(text, color) end
 
-	---Sets the nixie tube's color.
-	---@param colour create.peripheral.NixieTube.Color Name of the colour (dye) to display the text.
-	setTextColour = function(colour) end,
+---Sets the nixie tube's color.
+---@param color create.peripheral.NixieTube.Color Name of the color (dye) to display the text.
+function NixieTube.setTextColor(color) end
 
-	---Sets a custom signal for the nixie tubes.
-	---
-	---This one is unique, as it only lets you control up to two nixie tubes at once, while the other functions let you control entire arrays.
-	---@param first create.peripheral.NixieTube.Signal
-	---@param second create.peripheral.NixieTube.Signal
-	setSignal = function(first, second) end,
-}
+---Sets the nixie tube's color.
+---@param colour create.peripheral.NixieTube.Color Name of the colour (dye) to display the text.
+function NixieTube.setTextColour(colour) end
+
+---Sets a custom signal for the nixie tubes.
+---
+---This one is unique, as it only lets you control up to two nixie tubes at once, while the other functions let you control entire arrays.
+---@param first create.peripheral.NixieTube.Signal
+---@param second create.peripheral.NixieTube.Signal
+function NixieTube.setSignal(first, second) end
