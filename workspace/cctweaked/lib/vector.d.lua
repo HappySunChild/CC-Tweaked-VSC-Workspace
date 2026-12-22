@@ -5,11 +5,11 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/vector.html">Official Documentation</a></h2>
 ---@class cc.vectorlib
-local vector = {
-	---Construct a new `Vector` with the given coordinates.
-	---@param x number
-	---@param y number
-	---@param z number
-	---@return cc.vector.Vector vector The constructed vector.
-	new = function(x, y, z) end,
-}
+local vector = {}
+
+---Construct a new `Vector` with the given coordinates.
+---@param x number
+---@param y number
+---@param z number
+---@return cc.vector.Vector vector The constructed vector.
+function vector.new(x, y, z) end

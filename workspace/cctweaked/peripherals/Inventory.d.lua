@@ -2,46 +2,46 @@
 
 ---Methods for interacting with inventories.
 ---@class cc.peripheral.Inventory
-local Inventory = {
-	---Get the size of this inventory.
-	---@return integer slot_count The number of slots in this inventory.
-	size = function() end,
+local Inventory = {}
 
-	---List all items in this inventory. This returns a table, with an entry for each slot.
-	---
-	---The returned table is sparse, and so empty slots will be nil - it is recommended to loop over using `pairs` rather than `ipairs`.
-	---@return cc.types.items.BasicItemStackDetails[] items All items in this inventory.
-	list = function() end,
+---Get the size of this inventory.
+---@return integer slot_count The number of slots in this inventory.
+function Inventory.size() end
 
-	---Get detailed information about an item.
-	---@param slot integer The slot to get information about.
-	---@return cc.types.items.ItemStackDetails info Information about the item in this slot, or nil if not present.
-	getItemDetail = function(slot) end,
+---List all items in this inventory. This returns a table, with an entry for each slot.
+---
+---The returned table is sparse, and so empty slots will be nil - it is recommended to loop over using `pairs` rather than `ipairs`.
+---@return cc.types.items.BasicItemStackDetails[] items All items in this inventory.
+function Inventory.list() end
 
-	---Get the maximum number of items which can be stored in this slot.
-	---@param slot integer The slot.
-	---@return integer max The maximum number of items in this slot.
-	getItemLimit = function(slot) end,
+---Get detailed information about an item.
+---@param slot integer The slot to get information about.
+---@return cc.types.items.ItemStackDetails info Information about the item in this slot, or nil if not present.
+function Inventory.getItemDetail(slot) end
 
-	---Push items *from this inventory* into another connected one.
-	---
-	---This allows you to push items in an inventory to another inventory *on the same wired network*.
-	---**Both inventories must be attached to wired modems which are connected via a cable.**
-	---@param to_name string The name of the peripheral/inventory to push to. This is the string given to `peripheral.wrap`, and displayed by the wired modem.
-	---@param from_slot integer The slot in the current inventory to move items to.
-	---@param limit? integer The maximum number of items to move. Defaults to the current stack limit.
-	---@param to_slot? integer The slot in the target inventory to move to. If not given, the item will be inserted into any slot.
-	---@return integer transferred The number of transferred items.
-	pushItems = function(to_name, from_slot, limit, to_slot) end,
+---Get the maximum number of items which can be stored in this slot.
+---@param slot integer The slot.
+---@return integer max The maximum number of items in this slot.
+function Inventory.getItemLimit(slot) end
 
-	---Pull items from a connected inventory *into this inventory*.
-	---
-	---This allows you to push items in an inventory to another inventory *on the same wired network*.
-	---**Both inventories must be attached to wired modems which are connected via a cable.**
-	---@param from_name string The name of the peripheral/inventory to push to. This is the string given to `peripheral.wrap`, and displayed by the wired modem.
-	---@param from_slot integer The slot in the source inventory to move items from.
-	---@param limit? integer The maximum number of items to move. Defaults to the current stack limit.
-	---@param to_slot? integer The slot in current inventory to move to. If not given, the item will be inserted into any slot.
-	---@return integer transferred The number of transferred items.
-	pullItems = function(from_name, from_slot, limit, to_slot) end,
-}
+---Push items *from this inventory* into another connected one.
+---
+---This allows you to push items in an inventory to another inventory *on the same wired network*.
+---**Both inventories must be attached to wired modems which are connected via a cable.**
+---@param to_name string The name of the peripheral/inventory to push to. This is the string given to `peripheral.wrap`, and displayed by the wired modem.
+---@param from_slot integer The slot in the current inventory to move items to.
+---@param limit? integer The maximum number of items to move. Defaults to the current stack limit.
+---@param to_slot? integer The slot in the target inventory to move to. If not given, the item will be inserted into any slot.
+---@return integer transferred The number of transferred items.
+function Inventory.pushItems(to_name, from_slot, limit, to_slot) end
+
+---Pull items from a connected inventory *into this inventory*.
+---
+---This allows you to push items in an inventory to another inventory *on the same wired network*.
+---**Both inventories must be attached to wired modems which are connected via a cable.**
+---@param from_name string The name of the peripheral/inventory to push to. This is the string given to `peripheral.wrap`, and displayed by the wired modem.
+---@param from_slot integer The slot in the source inventory to move items from.
+---@param limit? integer The maximum number of items to move. Defaults to the current stack limit.
+---@param to_slot? integer The slot in current inventory to move to. If not given, the item will be inserted into any slot.
+---@return integer transferred The number of transferred items.
+function Inventory.pullItems(from_name, from_slot, limit, to_slot) end

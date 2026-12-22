@@ -124,9 +124,9 @@ local keys = {
 	rightCtrl = 345,
 	rightAlt = 346,
 	menu = 348,
-
-	---Translates a numerical key code to a human-readable name. The human-readable name is one of the constants in the keys API.
-	---@param code number The key code to look up.
-	---@return string? name The name of the key, or nil if not a valid key code.
-	getName = function(code) end,
 }
+
+---Translates a numerical key code to a human-readable name. The human-readable name is one of the constants in the keys API.
+---@param code number The key code to look up.
+---@return string? name The name of the key, or nil if not a valid key code.
+function keys.getName(code) end

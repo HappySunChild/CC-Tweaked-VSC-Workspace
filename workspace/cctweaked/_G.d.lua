@@ -39,15 +39,7 @@ _HOST = nil
 ---@type string
 _CC_DEFAULT_SETTINGS = nil
 
----Pauses execution for the specified number of seconds.
----
----As it waits for a fixed amount of world ticks, time will
----automatically be rounded up to the nearest multiple of 0.05 seconds.
----
----If you are using coroutines or the `parallel API`, it will only pause execution
----of the current thread, not the whole program.
----@param time number The number of seconds to sleep for, rounded up to the nearest multiple of 0.05.
-function sleep(time) end
+sleep = os.sleep
 
 ---Writes a line of text to the screen without a newline at the end,
 ---wrapping text if necessary.
