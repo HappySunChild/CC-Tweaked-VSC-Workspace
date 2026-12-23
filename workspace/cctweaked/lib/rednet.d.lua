@@ -42,7 +42,7 @@ function rednet.send(recipient, message, protocol) end
 ---Broadcasts a string message over the predefined CHANNEL_BROADCAST channel.
 ---The message will be received by every device listening to rednet.
 ---@param message cc.types.rednet.Transmittable The message to broadcast. Like with `modem.transmit`, this can contain any primitive type (numbers, booleans and strings) as well as tables. Other types (like functions), as well as metatables, will not be transmitted.
----@param protocol string The "protocol" to send this message under. When using rednet.receive one can filter to only receive messages sent under a particular protocol.
+---@param protocol? string The "protocol" to send this message under. When using rednet.receive one can filter to only receive messages sent under a particular protocol.
 function rednet.broadcast(message, protocol) end
 
 ---Wait for a rednet message to be received, or until `timeout` seconds have elapsed.
