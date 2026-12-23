@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/paintutils.html">Official Documentation</a></h2>
 ---@class cc.paintutilslib
-local paintutils = {}
+paintutils = {}
 
 ---Parses an image from a multi-line string
 ---@param image string The string containing the raw-image data.

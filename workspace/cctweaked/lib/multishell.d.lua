@@ -18,7 +18,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/multishell.html">Official Documentation</a></h2>
 ---@class cc.multishelllib
-local multishell = {}
+multishell = {}
 
 ---Get the currently visible process. This will be the one selected on the tab bar.
 ---

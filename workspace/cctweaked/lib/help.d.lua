@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/help.html">Official Documentation</a></h2>
 ---@class cc.helplib
-local help = {}
+help = {}
 
 ---Returns a colon-separated list of directories where help files are searched for. All directories are absolute.
 ---@return string path The current help search path, separated by colons.

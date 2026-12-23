@@ -5,7 +5,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/vector.html">Official Documentation</a></h2>
 ---@class cc.vectorlib
-local vector = {}
+vector = {}
 
 ---Construct a new `Vector` with the given coordinates.
 ---@param x number

@@ -1,7 +1,7 @@
 ---@meta
 
 ---@class cc.mathlib
-local math = {
+math = {
 	---The value of positive infinity.
 	---@type number
 	huge = nil,

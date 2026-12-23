@@ -15,7 +15,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/parallel.html">Official Documentation</a></h2>
 ---@class cc.parallellib
-local parallel = {}
+parallel = {}
 
 ---Switches between execution of the functions, until any of them finishes.
 ---If any of the functions errors, the message is propagated upwards from the `parallel.waitForAny` call.

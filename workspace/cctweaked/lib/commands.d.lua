@@ -9,7 +9,7 @@
 ---<h2 align="center"><a href="https://tweaked.cc/module/commands.html">Official Documentation</a></h2>
 ---@class cc.commandslib
 ---@field native cc.commandslib
-local commands = {}
+commands = {}
 
 ---Execute a specific command.
 ---@param command string The command to execute.

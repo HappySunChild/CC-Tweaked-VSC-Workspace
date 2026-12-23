@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/term.html">Official Documentation</a></h2>
 ---@class cc.termlib : cc.term.Redirect
-local term = {}
+term = {}
 
 ---Get the native terminal object of the current computer.
 ---

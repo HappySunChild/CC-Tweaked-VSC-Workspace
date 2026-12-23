@@ -6,7 +6,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/http.html">Official Documentation</a></h2>
 ---@class cc.httplib
-local http = {}
+http = {}
 
 ---Asynchronously determine whether a URL can be requested.
 ---

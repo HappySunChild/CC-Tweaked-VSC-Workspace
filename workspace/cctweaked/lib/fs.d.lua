@@ -13,7 +13,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/fs.html">Official Documentation</a></h2>
 ---@class cc.fslib
-local fs = {}
+fs = {}
 
 ---Provides completion for a file or directory name, suitable for use with _G.read.
 ---When a directory is a possible candidate for completion, two entries are included -

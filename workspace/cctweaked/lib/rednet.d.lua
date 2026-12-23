@@ -6,7 +6,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/rednet.html">Official Documentation</a></h2>
 ---@class cc.rednetlib
-local rednet = {
+rednet = {
 	CHANNEL_BROADCAST = 65535, ---The channel used by the Rednet API to broadcast messages.
 	CHANNEL_REPEAT = 65533, ---The channel used by the Rednet API to repeat messages.
 	MAX_ID_CHANNELS = 65500, ---The number of channels rednet reserves for computer IDs. Computers with IDs greater or equal to this limit wrap around to 0.

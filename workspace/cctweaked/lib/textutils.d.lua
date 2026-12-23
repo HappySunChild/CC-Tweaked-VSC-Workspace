@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/textutils.html">Official Documentation</a></h2>
 ---@class cc.textutilslib
-local textutils = {
+textutils = {
 	---A table representing an empty JSON array, in order to distinguish it from an empty JSON object.
 	---@type cc.types.textutils.EmptyJsonArray
 	empty_json_array = nil,

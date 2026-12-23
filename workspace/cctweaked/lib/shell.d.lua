@@ -5,7 +5,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/shell.html">Official Documentation</a></h2>
 ---@class cc.shelllib
-local shell = {}
+shell = {}
 
 ---Run a program with the supplied arguments.
 ---

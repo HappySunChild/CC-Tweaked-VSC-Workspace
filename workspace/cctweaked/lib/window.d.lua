@@ -8,7 +8,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/window.html">Official Documentation</a></h2>
 ---@class cc.windowlib
-local window = {}
+window = {}
 
 ---Returns a terminal object that is a space within the specified parent terminal object.
 ---This can then be used (or even redirected to) in the same manner as eg a wrapped monitor.

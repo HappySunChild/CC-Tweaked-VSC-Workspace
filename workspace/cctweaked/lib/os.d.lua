@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/os.html">Official Documentation</a></h2>
 ---@class cc.oslib
-local os = {}
+os = {}
 
 ---Pauses execution for the specified number of seconds.
 ---

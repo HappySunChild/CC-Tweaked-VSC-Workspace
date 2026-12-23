@@ -8,7 +8,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/keys.html">Official Documentation</a></h2>
 ---@class cc.keyslib
-local keys = {
+keys = {
 	space = 32,
 	apostrophe = 39,
 	comma = 44,

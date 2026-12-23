@@ -14,7 +14,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/gps.html">Official Documentation</a></h2>
 ---@class cc.gpslib
-local gps = {
+gps = {
 	---The channel which GPS requests and responses are broadcast on.
 	CHANNEL_GPS = 65534,
 }

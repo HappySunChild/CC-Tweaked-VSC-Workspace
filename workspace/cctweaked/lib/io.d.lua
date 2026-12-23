@@ -4,7 +4,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/io.html">Official Documentation</a></h2>
 ---@class cc.iolib
-local io = {
+io = {
 	---A file handle representing the "standard input". Reading from this file will prompt the user for input.
 	---@type cc.io.Handle
 	stdin = nil,

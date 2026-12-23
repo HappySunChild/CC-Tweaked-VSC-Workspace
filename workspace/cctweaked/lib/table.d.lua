@@ -1,7 +1,7 @@
 ---@meta
 
 ---@class cc.tablelib
-local table = {}
+table = {}
 
 ---Concatenates the elements of a table into a string.
 ---

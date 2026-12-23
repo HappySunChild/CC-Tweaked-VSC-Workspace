@@ -7,7 +7,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/turtle.html">Official Documentation</a></h2>
 ---@class cc.turtlelib
-local turtle = {
+turtle = {
 	---The builtin turtle API, without any generated helper functions.
 	---
 	---Historically this table behaved differently to the main turtle API,

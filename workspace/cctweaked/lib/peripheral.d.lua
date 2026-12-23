@@ -8,7 +8,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/peripheral.html">Official Documentation</a></h2>
 ---@class cc.peripherallib
-local peripheral = {}
+peripheral = {}
 
 ---Provides a list of all peripherals available.
 ---

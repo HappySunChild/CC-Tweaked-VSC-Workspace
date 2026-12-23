@@ -17,7 +17,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/module/colors.html">Official Documentation</a></h2>
 ---@class cc.colorslib
-local colors = {
+colors = {
 	white = 1,
 	orange = 2,
 	magenta = 4,

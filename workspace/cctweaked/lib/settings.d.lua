@@ -7,7 +7,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/settings.html">Official Documentation</a></h2>
 ---@class cc.settingslib
-local settings = {}
+settings = {}
 
 ---Define a new setting, optional specifying various properties about it.
 ---

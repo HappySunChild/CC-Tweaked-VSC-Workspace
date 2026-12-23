@@ -13,7 +13,7 @@
 ---
 ---<h2 align="center"><a href="https://tweaked.cc/modules/redstone.html">Official Documentation</a></h2>
 ---@class cc.redstonelib
-local redstone = {}
+redstone = {}
 
 ---Returns a table containing the six sides of the computer. Namely, "top", "bottom", "left", "right", "front" and "back".
 ---@return cc.types.peripheral.Side[] sides A table of valid sides.
